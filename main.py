@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "3 a.m.: production is down, our pager earned its keep, and the only "
-    "restart you need is sleep — engineers are on it, update by 3:20."
+    "Production picked 3 a.m. to faint, but your data landed safely on "
+    "the backups; we're reviving it — update by 3:20, no action needed."
 )
 
 
